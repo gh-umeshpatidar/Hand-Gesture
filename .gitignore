@@ -1,0 +1,4 @@
+gesture_model/
+*.md
+.venv/
+__pycache__/
